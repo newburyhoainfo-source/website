@@ -1,0 +1,38 @@
+[
+  {
+    "category": "Dues and meetings",
+    "questions": [
+      { "q": "How much are the 2027 annual dues?", "topic": "annual-dues-2027" },
+      { "q": "When are dues due, and can I pay in installments?", "topic": "annual-dues-2027" },
+      { "q": "When and where is the annual homeowners meeting?", "topic": "annual-meeting-2027" },
+      { "q": "Is there a board election this year?", "topic": "annual-meeting-2027" }
+    ]
+  },
+  {
+    "category": "Rules",
+    "questions": [
+      { "q": "Do I need approval to build a fence, shed or deck?", "topic": "architectural-review" },
+      { "q": "How many pets can I have?", "topic": "pet-leash-rules" },
+      { "q": "Do dogs need to be on a leash in common areas?", "topic": "pet-leash-rules" },
+      { "q": "When can holiday decorations go up, and when do they come down?", "topic": "holiday-decorations" }
+    ]
+  },
+  {
+    "category": "Services",
+    "questions": [
+      { "q": "What day is trash and recycling pickup?", "topic": "trash-recycling-schedule" },
+      { "q": "How do I schedule a bulk item pickup?", "topic": "trash-recycling-schedule" },
+      { "q": "Who mows the strip between the sidewalk and the street?", "topic": "landscaping-common-areas" },
+      { "q": "Who do I contact about a street light that is out?", "topic": "report-maintenance-issues" }
+    ]
+  },
+  {
+    "category": "Community and amenities",
+    "questions": [
+      { "q": "Where can I park when it snows?", "topic": "winter-parking-snow-removal" },
+      { "q": "Who clears the sidewalk in front of my house?", "topic": "winter-parking-snow-removal" },
+      { "q": "What are the pool hours?", "topic": "pool-clubhouse-reservations" },
+      { "q": "How do I reserve the clubhouse?", "topic": "pool-clubhouse-reservations" }
+    ]
+  }
+]
