@@ -24,7 +24,7 @@ Changes that alter the outside appearance of your home or lot need written appro
 
 ## How to apply
 
-1. Email the [secretary](mailto:secretary@example.com) a short description, a sketch or photo, and the materials and colors.
+1. [Contact the board](#/contact) with a short description, a sketch or photo, and the materials and colors.
 2. The ARC reviews complete requests within **30 days**.
 3. You receive a written decision. Work may begin after approval.
 

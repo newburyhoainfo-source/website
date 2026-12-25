@@ -5,24 +5,26 @@ category: Finance
 date: 2026-12-10
 ---
 
-The board approved the 2027 budget at the November meeting. Annual dues are **$185 for nonpond lots** and **$425 for pond lots**. The 3% due increase is to cover the cost of rising vendor prices.
+The board approved the 2027 budget at the 2026 Annual meeting. Annual dues are **$185 for nonpond lots** and **$425 for pond lots**. The 3% due increase over last year is to cover the cost of rising vendor prices.
+
+## Services Provided
+Dues cover 
 
 ## Payment schedule
 
-| Option | Amount | Due date |
-| --- | --- | --- |
-| Pay in full | $840 | January 31, 2027 |
-| Two installments | $420 each | January 31 and July 31, 2027 |
-| Quarterly | $210 each | Jan 31, Apr 30, Jul 31, Oct 31, 2027 |
+| Lot Type| Amount |
+| --- | --- |
+| Pond Lot | $425 |
+| Non-Pond Lot | $185 |
 
-## How to pay
+## General Payment Information
 
-1. Mail a check payable to *Newbury Pointe HOA* to the treasurer's address on your dues notice.
-2. Drop a check in the locked mailbox at the clubhouse entrance.
-3. Set up a bank bill-pay payment using the account number on your dues notice.
+Typically an invoice will be mailed to your home address at the start of the year. It will contain all the information needed to make your due payment. Instructions typically direct the homeowner to mail a personal check, cashiers check, or money order made payable to *Newbury Pointe HOA* to the PO Box listed on the dues notice.
 
 ## Late payments
 
-Payments received more than 30 days after the due date carry a $25 late fee. Accounts more than 90 days past due may be referred for collection under the covenants.
+Payments postmarked after the date specified on the invoice incur an additional $50 late fee.
 
-Questions about your balance? Email the [treasurer](mailto:treasurer@example.com).
+## Questions
+
+Do not hesitate to reach out! [Contact the board](#/contact).

@@ -7,17 +7,20 @@ Newbury Pointe Homeowners Association maintains the shared spaces, amenities and
 ## What the association does
 
 - Maintains common areas, entrances, retention ponds and walking paths
-- Operates the pool and clubhouse
 - Administers the community covenants and architectural review
 - Collects annual dues and manages the neighborhood budget
 - Hosts the annual meeting and communicates board decisions
 
 ## How the board works
 
-The board has five volunteer members elected by homeowners to two-year terms. The board meets on the second Tuesday of each month at 7:00 PM in the clubhouse. Meetings are open to all homeowners.
+The board has four volunteer officers elected by homeowners to two-year terms. The four officer roles are as follows:
+- President
+- Vice President
+- Treasurer
+- Secretary
+
+They meet once a quarter to discuss neighborhood matters. Between quarterly meetings they discuss, budget, resolve urgent issues such as broken sprinklers, streetlight outages, or landscape needs. The board also maintains this website and answers emails.
 
 ## About this website
 
-This site is read-only. It shares announcements, rules, schedules and contact details. To ask a question or report a problem, use the [contact page](#/contact).
-
-> The content shown here is sample content. Replace it with your association's real information before sharing the site.
+This site shares announcements, rules, schedules and contact details. To ask a question or report a problem, use the [contact page](#/contact).

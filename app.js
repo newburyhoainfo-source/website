@@ -4,12 +4,12 @@
      #/topic/<slug>     full content for one card
      #/about            about page (content/pages/about.md)
      #/faq              questions linking to topics (content/faq.json)
-     #/contact          board members, from content/site.json
+     #/contact          embedded Google Form, URL in content/site.json
 */
 (function () {
   var PAGE_SIZE = 6;
   var app = document.getElementById("main");
-  var site = { name: "HOA", tagline: "", board: [] };
+  var site = { name: "HOA", tagline: "" };
   var topics = [];
 
   /* ---------- helpers ---------- */
@@ -140,13 +140,13 @@
 
   function contactView() {
     var c = site.contact || {};
-    var html = '<article class="article"><h1>Contact the board</h1>' +
-      '<div class="prose"><p>' + esc(c.intro || "Email the board member listed for your question.") + "</p></div>" +
-      '<ul class="board">' + (site.board || []).map(function (b) {
-        return '<li><span class="role">' + esc(b.role) + '</span><span class="name">' + esc(b.name) + "</span>" +
-          '<a href="mailto:' + esc(b.email) + '">' + esc(b.email) + "</a></li>";
-      }).join("") + "</ul></article>";
-    app.innerHTML = html;
+    var html = '<article class="article">'
+    if (c.formUrl) {
+      var openUrl = c.formUrl.replace(/([?&])embedded=true&?/, "$1").replace(/[?&]$/, "");
+      html += '<iframe class="contact-form" src="' + esc(c.formUrl) + '" title="Contact the board form" loading="lazy">Loading…</iframe>' +
+        '<p class="contact-fallback">Form not showing? <a href="' + esc(openUrl) + '" target="_blank" rel="noopener noreferrer">Open the form in a new tab</a>.</p>';
+    }
+    app.innerHTML = html + "</article>";
     setPage("Contact", "contact");
   }
 

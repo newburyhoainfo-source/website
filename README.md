@@ -5,13 +5,13 @@ A read-only single page app. Plain HTML, CSS and JavaScript with no build step a
 ## Structure
 
 ```
-index.html            page shell and top nav (Home, About, FAQ, Contact)
+index.html            page shell and top nav (Home, About, FAQ, Contact); bump the ?v= number on the CSS/JS links whenever those files change
 styles.css            all styling, light and dark
 markdown.js           small markdown renderer
 app.js                hash router, paginated cards, topic, about, FAQ and contact views
 build-index.js        builds content/index.json from topic front matter
 content/
-  site.json           site name, tagline, footer, contact intro, board members
+  site.json           site name, tagline, footer, contact intro, contact form URL
   index.json          generated list of topics (do not edit by hand)
   faq.json            FAQ questions, each linking to a topic
   pages/about.md      About page
@@ -26,7 +26,7 @@ content/
 | `#/topic/<file-name>` | Full content for one card |
 | `#/about` | About page |
 | `#/faq` | FAQ questions grouped by category, each linking to a topic |
-| `#/contact` | Board names with email links |
+| `#/contact` | Embedded Google Form for messaging the board |
 
 Hash routes mean S3 and CloudFront need no rewrite rules.
 

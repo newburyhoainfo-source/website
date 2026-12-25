@@ -11,13 +11,7 @@ For fire, medical emergencies or crimes in progress, call **911**.
 
 ## Non-emergency issues
 
-| Issue | Who to contact |
-| --- | --- |
-| Street light out | Email the [vice president](mailto:vicepresident@example.com) with the nearest address |
-| Fallen tree or branch in a common area | Email the [president](mailto:president@example.com) |
-| Pool or clubhouse problem | Email the [vice president](mailto:vicepresident@example.com) |
-| Covenant question or neighbor concern | Email the [secretary](mailto:secretary@example.com) |
-| Billing or dues question | Email the [treasurer](mailto:treasurer@example.com) |
+[Contact the board](#/contact) about street lights that are out, fallen trees or branches in common areas, pool or clubhouse problems, covenant questions or neighbor concerns, and billing or dues questions.
 
 ## What to include
 

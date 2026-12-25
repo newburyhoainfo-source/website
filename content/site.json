@@ -3,13 +3,7 @@
   "tagline": "News, rules, schedules and contacts for Newbury Pointe homeowners.",
   "footer": "Newbury Pointe Homeowners Association. This website is informational and read-only.",
   "contact": {
-    "intro": "Email the board member listed for your question. The board typically replies within three business days. For emergencies, call 911 first."
-  },
-  "board": [
-    { "role": "President", "name": "Dana Whitfield", "email": "president@example.com" },
-    { "role": "Vice President", "name": "Marcus Oyelaran", "email": "vicepresident@example.com" },
-    { "role": "Treasurer", "name": "Priya Raman", "email": "treasurer@example.com" },
-    { "role": "Secretary", "name": "Tom Kowalski", "email": "secretary@example.com" },
-    { "role": "Member at Large", "name": "Elena Guzman", "email": "atlarge@example.com" }
-  ]
+    "intro": "Send the board a message using the form below. The board typically replies within three business days.",
+    "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSf5Z3qFShFUayY1mrTg4bZLhIFhJKjQ2QZoIWjv0hbSdxCD-w/viewform?embedded=true"
+  }
 }

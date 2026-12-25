@@ -24,4 +24,4 @@ The clubhouse can be reserved for private events by homeowners in good standing.
 | Refundable deposit | $150 |
 | Capacity | 40 people |
 
-Reserve at least 14 days ahead by emailing the [vice president](mailto:vicepresident@example.com) with your date, event type and expected headcount. Events must end by 10:00 PM.
+Reserve at least 14 days ahead by [contacting the board](#/contact) with your date, event type and expected headcount. Events must end by 10:00 PM.

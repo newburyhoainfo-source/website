@@ -107,11 +107,8 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 .faq .summary { color: var(--muted); font-size: .95rem; }
 
 /* Contact */
-.board { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; gap: .9rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
-.board li { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 1rem 1.25rem; display: flex; flex-direction: column; gap: .15rem; }
-.board .role { color: var(--muted); font-size: .9rem; }
-.board .name { font: 700 1.15rem var(--font-display); }
-.board a { word-break: break-all; font-weight: 600; }
+.contact-form { display: block; width: 100%; max-width: 640px; height: 608px; margin: 1.5rem 0 0; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+.contact-fallback { color: var(--muted); font-size: .95rem; }
 
 .notice { padding: 1rem 1.25rem; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
 .loading { color: var(--muted); }

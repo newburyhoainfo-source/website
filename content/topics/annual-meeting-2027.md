@@ -22,8 +22,8 @@ All homeowners are invited to the annual meeting.
 
 ## Voting
 
-Each home has one vote. If you cannot attend, you may give your proxy to another homeowner in writing. Proxy forms are available from the [secretary](mailto:secretary@example.com). A quorum requires 25 percent of homes, in person or by proxy.
+Each home has one vote. If you cannot attend, you may give your proxy to another homeowner in writing. Proxy forms are available from the board; [contact the board](#/contact) to request one. A quorum requires 25 percent of homes, in person or by proxy.
 
 ## Running for the board
 
-Interested homeowners should email the secretary by January 5, 2027, with a short statement about why they want to serve.
+Interested homeowners should [contact the board](#/contact) by January 5, 2027, with a short statement about why they want to serve.
