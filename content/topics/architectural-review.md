@@ -12,7 +12,7 @@ Changes that alter the outside appearance of your home or lot need written appro
 - Fences and gates
 - Sheds, pergolas and other outbuildings
 - Exterior paint color changes
-- Roof replacement with a different material or color
+- Roof replacement with a different material
 - Patio additions, decks and swimming pools
 - Solar panels
 
@@ -24,8 +24,7 @@ Changes that alter the outside appearance of your home or lot need written appro
 
 ## How to apply
 
-1. [Contact the board](#/contact) with a short description, a sketch or photo, and the materials and colors.
+1. [Contact the board](#/contact) with a short description and the materials and colors.
 2. The ARC reviews complete requests within **30 days**.
 3. You receive a written decision. Work may begin after approval.
 
-Approved fences may be up to 6 feet tall in back yards and 4 feet tall in front yards.

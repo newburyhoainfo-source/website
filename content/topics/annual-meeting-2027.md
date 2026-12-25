@@ -1,5 +1,5 @@
 ---
-title: Annual homeowners meeting, January 2027
+title: Annual homeowners meeting
 summary: Date, location and agenda for the annual meeting, including the board election.
 category: Meetings
 date: 2026-12-12
@@ -7,17 +7,16 @@ date: 2026-12-12
 
 All homeowners are invited to the annual meeting.
 
-- **Date:** Tuesday, January 12, 2027
-- **Time:** 7:00 PM (doors open at 6:30 PM)
-- **Location:** Newbury Pointe Clubhouse
+- **Date:** To Be Announced
+- **Time:** To Be Announced
+- **Location:** Osceola Town Hall located at 850 Lincolnway West, Osceola, IN 46561
 
 ## Agenda
 
 1. Call to order and quorum check
-2. Approval of last year's minutes
-3. Treasurer's report and 2027 budget
-4. Board election for two open seats
-5. Open forum for homeowner questions
+2. Treasurer's report and 2028 budget
+3. Board officer election (if due)
+4. Open forum for homeowner questions
 6. Adjournment
 
 ## Voting

@@ -1,30 +1,36 @@
 ---
 title: 2027 annual dues and payment options
-summary: Dues amounts, due dates and the ways to pay for the 2027 budget year.
+summary: Dues amounts, due dates, and ways to pay for the 2027 budget year.
 category: Finance
 date: 2026-12-10
 ---
 
-The board approved the 2027 budget at the 2026 Annual meeting. Annual dues are **$185 for nonpond lots** and **$425 for pond lots**. The 3% due increase over last year is to cover the cost of rising vendor prices.
+The board approved the 2027 budget at the 2026 annual meeting. Annual dues are **$185 for non-pond lots** and **$425 for pond lots**. This 3% dues increase over last year helps cover rising vendor costs.
 
-## Services Provided
+## Services provided
+
 Dues cover 
+- common-area landscaping and sprinklers
+- pond maintenance and sprinklers
+- HOA insurance
+- administrative expenses (website, flyers, newsletters, stamps, envelopes, etc)
+- street light maintenance
 
 ## Payment schedule
 
-| Lot Type| Amount |
-| --- | --- |
-| Pond Lot | $425 |
-| Non-Pond Lot | $185 |
+| Lot Type | Amount | Due Date |
+| --- | --- | --- |
+| Pond Lot | $425 | Stated on annual invoice mailed in January |
+| Non-Pond Lot | $185 | Stated on annual invoice mailed in January |
 
-## General Payment Information
+## General payment information
 
-Typically an invoice will be mailed to your home address at the start of the year. It will contain all the information needed to make your due payment. Instructions typically direct the homeowner to mail a personal check, cashiers check, or money order made payable to *Newbury Pointe HOA* to the PO Box listed on the dues notice.
+An invoice will be mailed to your home address at the start of the year with all the information needed to make your dues payment. Mail a personal check, cashier's check, or money order made payable to *Newbury Pointe HOA* to the PO Box listed on the notice.
 
 ## Late payments
 
-Payments postmarked after the date specified on the invoice incur an additional $50 late fee.
+Payments postmarked after the date specified on the invoice incur an additional **$50 late fee**. If dues remain unpaid, the HOA may place a lien on the property.
 
 ## Questions
 
-Do not hesitate to reach out! [Contact the board](#/contact).
+Have a question? [Contact the board](#/contact).
