@@ -1,7 +1,7 @@
 [
   {
     "slug": "annual-meeting-2027",
-    "title": "Annual homeowners meeting, January 2027",
+    "title": "Annual homeowners meeting",
     "summary": "Date, location and agenda for the annual meeting, including the board election.",
     "category": "Meetings",
     "date": "2026-12-12"
@@ -9,14 +9,14 @@
   {
     "slug": "annual-dues-2027",
     "title": "2027 annual dues and payment options",
-    "summary": "Dues amounts, due dates and the ways to pay for the 2027 budget year.",
+    "summary": "Dues amounts, due dates, and ways to pay for the 2027 budget year.",
     "category": "Finance",
     "date": "2026-12-10"
   },
   {
     "slug": "winter-parking-snow-removal",
     "title": "Winter parking and snow removal",
-    "summary": "Where to park during snow events and how the plowing contractor clears our streets.",
+    "summary": "Where to park during snow events and how plows clear our streets.",
     "category": "Community",
     "date": "2026-12-05"
   },
@@ -35,20 +35,6 @@
     "date": "2026-11-20"
   },
   {
-    "slug": "holiday-decorations",
-    "title": "Holiday lights and decoration guidelines",
-    "summary": "When decorations can go up and come down, plus tips for safe outdoor lighting.",
-    "category": "Community",
-    "date": "2026-11-15"
-  },
-  {
-    "slug": "pool-clubhouse-reservations",
-    "title": "Pool and clubhouse reservations",
-    "summary": "Hours, guest rules and how to reserve the clubhouse for private events.",
-    "category": "Amenities",
-    "date": "2026-10-30"
-  },
-  {
     "slug": "landscaping-common-areas",
     "title": "Landscaping and common area maintenance",
     "summary": "What the landscaping contractor handles and what stays the homeowner's job.",
@@ -58,7 +44,7 @@
   {
     "slug": "pet-leash-rules",
     "title": "Pet and leash rules",
-    "summary": "Leash requirements, waste cleanup and limits on the number of pets per home.",
+    "summary": "Leash requirements, waste cleanup, limits, and covenant pet guidelines.",
     "category": "Rules",
     "date": "2026-09-22"
   },

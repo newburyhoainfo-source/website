@@ -26,8 +26,8 @@ Pick up after your pet immediately.
 ## Enclosures and shelters
 
 - No kennels are permitted.
-- Dog exercise areas must be approved by Architectural Control Committee approval.
-- Detached pet shelters require written Architectural Control Committee approval, must blend with the home (including horizontal vinyl siding), and must sit in the rear yard (detached buildings are not allowed on water feature lots).
+- Dog exercise areas must be approved by the [Architectural Control Committee](#/topic/architectural-review).
+- Detached pet shelters require written [Architectural Control Committee approval](#/topic/architectural-review), must blend with the home (including horizontal vinyl siding), and must sit in the rear yard (detached buildings are not allowed on water feature lots).
 
 ## Wildlife
 

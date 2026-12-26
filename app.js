@@ -1,6 +1,7 @@
 /* Read-only HOA single page app.
    Routes (hash based, so no server rewrite rules are needed on S3):
      #/                 home: paginated cards   (#/?page=2 for later pages)
+                        search box filters title/summary/category (#/?q=parking)
      #/topic/<slug>     full content for one card
      #/about            about page (content/pages/about.md)
      #/faq              questions linking to topics (content/faq.json)
@@ -57,15 +58,8 @@
   }
 
   /* ---------- views ---------- */
-  function homeView(query) {
-    var total = Math.max(1, Math.ceil(topics.length / PAGE_SIZE));
-    var page = Math.min(total, Math.max(1, parseInt(query.page, 10) || 1));
-    var slice = topics.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
-
-    var html = '<div class="page-head"><h1>' + esc(site.name) + "</h1>" +
-      (site.tagline ? "<p>" + esc(site.tagline) + "</p>" : "") + "</div>";
-
-    html += '<div class="grid">' + slice.map(function (t) {
+  function cardsHtml(list) {
+    return '<div class="grid">' + list.map(function (t) {
       return '<a class="card" href="#/topic/' + encodeURIComponent(t.slug) + '">' +
         '<div class="meta">' + (t.category ? '<span class="tag">' + esc(t.category) + "</span>" : "") +
         (t.date ? "<span>" + fmtDate(t.date) + "</span>" : "") + "</div>" +
@@ -73,9 +67,74 @@
         "<p>" + esc(t.summary || "") + "</p>" +
         '<span class="more">Read more →</span></a>';
     }).join("") + "</div>";
+  }
 
-    if (total > 1) html += pager(page, total);
+  /* Every typed word must appear somewhere in the title, summary or category. */
+  function searchTopics(q) {
+    var words = q.toLowerCase().split(/\s+/).filter(Boolean);
+    return topics.filter(function (t) {
+      var hay = [t.title, t.summary, t.category].join(" ").toLowerCase();
+      return words.every(function (w) { return hay.indexOf(w) !== -1; });
+    });
+  }
+
+  /* Fills the results area only, so the search box keeps focus while typing. */
+  function renderResults(box, q, pageParam) {
+    var status = document.getElementById("search-status");
+    var clear = document.getElementById("search-clear");
+    q = q.trim();
+    clear.hidden = !q;
+
+    if (q) {
+      var hits = searchTopics(q);
+      status.textContent = (hits.length === 0 ? "No topics match " :
+        hits.length + (hits.length === 1 ? " topic matches " : " topics match ")) + "“" + q + "”";
+      box.innerHTML = hits.length ? cardsHtml(hits)
+        : '<div class="notice"><p>Try a different word, browse the <a href="#/faq">FAQ</a>, ' +
+          'or <a href="#/contact">contact the board</a>.</p></div>';
+      return;
+    }
+
+    status.textContent = "";
+    var total = Math.max(1, Math.ceil(topics.length / PAGE_SIZE));
+    var page = Math.min(total, Math.max(1, parseInt(pageParam, 10) || 1));
+    box.innerHTML = cardsHtml(topics.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE)) +
+      (total > 1 ? pager(page, total) : "");
+  }
+
+  function homeView(query) {
+    var q = query.q || "";
+    // The site name and tagline live in the header; this h1 is for screen readers and focus.
+    var html = '<h1 class="sr-only">' + esc(site.name) + " topics</h1>";
+
+    html += '<form class="search" role="search">' +
+      '<label for="search-input">Search topics</label>' +
+      '<div class="search-row">' +
+      '<input id="search-input" type="search" autocomplete="off" placeholder="e.g. parking, dues, pool" value="' + esc(q) + '">' +
+      '<button type="button" id="search-clear" hidden>Clear</button></div>' +
+      '<p id="search-status" class="search-status" aria-live="polite"></p></form>' +
+      '<div id="results"></div>';
+
     app.innerHTML = html;
+    var input = document.getElementById("search-input");
+    var box = document.getElementById("results");
+
+    function update() {
+      var v = input.value.trim();
+      // replaceState changes the URL without firing hashchange, so the view isn't rebuilt
+      // and typing doesn't add a history entry per keystroke.
+      history.replaceState(null, "", v ? "#/?q=" + encodeURIComponent(v) : "#/");
+      renderResults(box, v, 1);
+    }
+    input.addEventListener("input", update);
+    app.querySelector(".search").addEventListener("submit", function (e) { e.preventDefault(); });
+    document.getElementById("search-clear").addEventListener("click", function () {
+      input.value = "";
+      update();
+      input.focus();
+    });
+
+    renderResults(box, q, query.page);
     setPage("", "home");
   }
 
@@ -167,6 +226,9 @@
     site = res[0];
     topics = res[1];
     document.getElementById("brand").textContent = site.name;
+    var tagline = document.getElementById("tagline");
+    tagline.textContent = site.tagline || "";
+    tagline.hidden = !site.tagline;
     document.getElementById("footer-text").textContent = site.footer || site.name;
     window.addEventListener("hashchange", route);
     route();
