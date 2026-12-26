@@ -19,8 +19,7 @@
   {
     "category": "Services",
     "questions": [
-      { "q": "What day is trash and recycling pickup?", "topic": "trash-recycling-schedule" },
-      { "q": "How do I schedule a bulk item pickup?", "topic": "trash-recycling-schedule" },
+      { "q": "Are there deals on trash pickup?", "topic": "borden-promo" },
       { "q": "Who mows the strip between the sidewalk and the street?", "topic": "landscaping-common-areas" },
       { "q": "Who do I contact about a street light that is out?", "topic": "report-maintenance-issues" }
     ]
@@ -29,7 +28,7 @@
     "category": "Community and amenities",
     "questions": [
       { "q": "Where can I park when it snows?", "topic": "winter-parking-snow-removal" },
-      { "q": "Who clears the sidewalk in front of my house?", "topic": "winter-parking-snow-removal" }
+      { "q": "Who clears the street in front of my house?", "topic": "winter-parking-snow-removal" }
     ]
   }
 ]

@@ -14,7 +14,7 @@ Public snow removal and salting are handled by the Osceola Street Department. Se
 
 ## Sidewalks and driveways
 
-Homeowners are responsible for clearing their own driveways and the sidewalk in front of their home. Please try not to shovel or blow snow back into the street.
+Homeowners are responsible for clearing their own driveways and the sidewalk in front of their home. Try not to shovel or blow snow back into the street. Please keep the sidewalks clear so that children have a clear path to get to bus stops, pet owners can walk their pets, and pedestrians aren't forced to walk down the street.
 
 ## Ice and salt
 

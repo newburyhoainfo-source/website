@@ -1,5 +1,26 @@
 [
   {
+    "slug": "borden-promo",
+    "title": "Trash service promotion (Borden Waste-Away)",
+    "summary": "Discounted neighborhood trash service rates for Borden Waste-Away customers.",
+    "category": "Services",
+    "date": "2026-12-26"
+  },
+  {
+    "slug": "new-resident",
+    "title": "Welcome to Newbury Pointe",
+    "summary": "Essential HOA info, key reminders, and helpful contacts for new residents.",
+    "category": "Community",
+    "date": "2026-12-26"
+  },
+  {
+    "slug": "vehicle-parking",
+    "title": "RV, trailer, and commercial vehicle parking",
+    "summary": "Rules for campers, trailers, boats, work trucks, and off-road vehicles in Newbury Pointe.",
+    "category": "Rules",
+    "date": "2026-12-26"
+  },
+  {
     "slug": "annual-meeting-2027",
     "title": "Annual homeowners meeting",
     "summary": "Date, location and agenda for the annual meeting, including the board election.",
@@ -21,16 +42,9 @@
     "date": "2026-12-05"
   },
   {
-    "slug": "trash-recycling-schedule",
-    "title": "Trash, recycling and bulk pickup schedule",
-    "summary": "Weekly pickup days, what goes in the recycling bin and how to schedule bulk items.",
-    "category": "Services",
-    "date": "2026-11-28"
-  },
-  {
     "slug": "architectural-review",
-    "title": "Architectural review for fences, sheds and exterior changes",
-    "summary": "Which exterior projects need board approval and how long review takes.",
+    "title": "Architectural review for fences, sheds, and exterior changes",
+    "summary": "Which exterior projects need Architectural Control Committee approval and how to apply.",
     "category": "Rules",
     "date": "2026-11-20"
   },
@@ -51,7 +65,7 @@
   {
     "slug": "report-maintenance-issues",
     "title": "Reporting maintenance issues and emergencies",
-    "summary": "Who to contact for street lights, water problems, safety hazards and urgent situations.",
+    "summary": "Who to contact for street lights, water problems, safety hazards, and urgent situations.",
     "category": "Services",
     "date": "2026-08-18"
   }
